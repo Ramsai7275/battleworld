@@ -1,0 +1,26 @@
+GIT PROCESS STEP BY STEP
+1.git version  check the version of github
+2.git config user.name ‘alpha’
+3.git config user.email ‘alphabetagamma@gmail.com’
+4.git config list it shows our username and mail in cmd prompt
+We should go to folder which we want to push to github and run cmd at taskbar
+5. git init git starts tracking folder
+6.git status it shows tracked and untracked files
+7.copy and paste the git remote add origin
+8.git remote -v to know the path of files saving in github
+9.git add ‘file name’
+10.git commit -m ‘topic name’
+11.git push -u origin main
+
+	If we delete any file in the github and if we want to delete in the local pc too then use pull command (git pull) results in delete in local pc also.
+	If we want to restore the deleted file use 
+1.	(git log --oneline) there we can find the source id
+2.	(git restore --source=sourceid -- “file name” )
+3.	Then we normally push into git
+	If we delete any file in the local pc and if we want to delete in the github then 
+(git rm “file name”) and then (git commit -m “deleted file name”)
+	if we want to reflect all changes at once then
+(git add -A) and then (git commit -m “reflected file name”)
+
+{{{{{HERE REELECTED INCLUDES MODIFY,DELETE,ADD}}}}}
+
